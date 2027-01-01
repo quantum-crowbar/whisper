@@ -3,8 +3,8 @@
 Target MCU: **Waveshare ESP32-S3-Zero** (USB-C, no built-in mic/SD, no JST charging).
 Silkscreen pin numbers are GPIO numbers directly.
 
-**Status: full assembly soldered (2026-10-11); power-up smoke test and output voltages
-checked; peripherals not yet validated.** Treat this file as the as-built wiring (slide switch and GPIO1 button confirmed in place). If the hardware
+**Status (2027-01-01): the S3 burned and the 2026-10-11 assembly was cut apart; rebuilding
+with a new S3.** Treat this file as the wiring plan for the rebuild. If the hardware
 and this file disagree, fix the file and note it in the devlog.
 
 Full connection map (all GPIOs, rails, power chain): [wiring-diagram.md](wiring-diagram.md).
@@ -108,6 +108,8 @@ regardless of charge state; the S3's onboard LDO then makes 3.3V for every perip
 | 33–37 | Not exposed (octal PSRAM) |
 
 ## Verified
+
+These results are from the 2026-10-11 build, before the S3 burned. Recheck them on the rebuild.
 
 - **Power-up smoke test (2026-10-11):** powered from the battery, no faults; charging via
   the TP4056 works.

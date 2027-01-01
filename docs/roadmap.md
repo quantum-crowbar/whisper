@@ -53,7 +53,7 @@ validated on hardware.
 runtime needs a real measurement before Phase 4 (see [BOM notes](../hardware/bom.md#notes)).
 
 **Can proceed without that purchase:**
-- Bench-test I2S mic, OLED, and record button (assembly is soldered; no SD needed)
+- Bench-test I2S mic, OLED, and record button (after the rebuild; no SD needed)
 - Scaffold the Android project; integrate whisper.cpp against sample WAVs
 - Confirm the SD reader module's real footprint (drives enclosure sizing — specs.md §7)
 
@@ -80,6 +80,7 @@ all three deliverables — firmware, app, enclosure — are physically in hand (
 - [x] OLED powered (booster GND, S3 3V3 → VCC); record button on GPIO1
 - [ ] ⛔ microSD card (pending purchase)
 - [x] LiPo battery in hand (400mAh — under target, runtime TBD)
+- [ ] Rebuild with a new S3 (first one burned; 2026-10-11 assembly cut apart, noted 2027-01-01)
 - [x] Full assembly soldered 2026-10-11: OLED I2C (GPIO8/9), mic (GPIO4/5/6), SD reader (GPIO10–13) ([pinout](../hardware/pinout.md))
 - [x] Power-up smoke test on battery; charging and rail voltages (incl. BS02 V4 5V output) measured 2026-10-11
 - [ ] Bench-test each peripheral individually: I2S → SD → OLED → button → power
