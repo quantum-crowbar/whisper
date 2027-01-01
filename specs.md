@@ -156,6 +156,7 @@ Board setting: "ESP32S3 Dev Module," USB CDC on boot enabled (for Serial over na
 - [x] LiPo battery in hand (400mAh — under target, runtime TBD)
 - [x] Full assembly soldered, all peripherals wired (2026-10-11)
 - [x] Power-up smoke test on battery; charging and rail voltages measured (2026-10-11)
+- [ ] Rebuild with a new S3 (first one burned; old assembly cut apart, noted 2027-01-01)
 - [ ] Bench-test each peripheral individually (I2S → SD → OLED → button → power)
 
 ### Phase 1 — Base firmware (v0.1 done)
